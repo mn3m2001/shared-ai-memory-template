@@ -1,0 +1,47 @@
+# Shared AI memory: keep secrets and junk out of the repository.
+# Note: this only blocks files by name. It cannot catch a secret typed
+# inside a summary, so never write secrets into memory files.
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+*.env
+secrets/
+secret/
+*secret*
+*credentials*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa*
+id_ed25519*
+*.kdbx
+service-account*.json
+token*.json
+
+# Local-only notes you don't want synced
+*.local.md
+private/
+
+# Databases and exports from other memory tools
+*.db
+*.sqlite
+*.sqlite3
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Sync and temp files
+.tmp*/
+*.tmp
+~$*
