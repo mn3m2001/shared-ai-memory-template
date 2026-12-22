@@ -1,5 +1,7 @@
 # Shared AI Memory
 
+![Shared AI Memory: one memory folder for every AI tool](assets/mn3m-ai-memory-linkedin.png)
+
 One memory folder that all your AI tools read from and write to, so you can stop a piece of work in one tool and pick it up in another without explaining everything again.
 
 It is plain Markdown files in a folder. No server, no database, no paid service. You keep the folder in Google Drive or in a private GitHub repository (or both), and each tool reads it at the start of a chat and adds a short summary at the end.
